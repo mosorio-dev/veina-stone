@@ -58,6 +58,13 @@ function App() {
   const [showQuote, setShowQuote] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
   const [lang, setLang] = useState<Lang>('en');
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 40);
+    window.addEventListener('scroll', onScroll, { passive: true });
+    return () => window.removeEventListener('scroll', onScroll);
+  }, []);
 
   const tr = t[lang];
 
@@ -67,7 +74,7 @@ function App() {
   return (
     <div>
       {/* NAVBAR */}
-      <nav className="navbar">
+      <nav className={`navbar${scrolled ? ' scrolled' : ''}`}>
         <div className="navbar-logo">
   VEINA<span className="navbar-logo-dot">·</span>STONE
 </div>

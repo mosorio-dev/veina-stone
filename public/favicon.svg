@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Background -->
+  <rect width="64" height="64" rx="12" fill="#1a1a2e"/>
+  <!-- Decorative top line -->
+  <rect x="12" y="10" width="40" height="2" rx="1" fill="#c8a96e" opacity="0.5"/>
+  <!-- V letter -->
+  <polygon points="10,16 22,16 32,44 42,16 54,16 32,54" fill="#c8a96e"/>
+  <!-- Inner V cutout for style -->
+  <polygon points="18,16 26,16 32,36 38,16 46,16 32,46" fill="#1a1a2e"/>
+  <!-- Decorative bottom line -->
+  <rect x="12" y="52" width="40" height="2" rx="1" fill="#c8a96e" opacity="0.5"/>
+</svg>

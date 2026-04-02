@@ -6,7 +6,10 @@
       "Bash(npx tsc:*)",
       "Bash(npm run:*)",
       "Bash(gh auth:*)",
-      "Bash(git -C /Users/manuelosorioochoa/Documents/Projects/Bizbridge-AI/countertops-app status)"
+      "Bash(git -C /Users/manuelosorioochoa/Documents/Projects/Bizbridge-AI/countertops-app status)",
+      "Bash(git add:*)",
+      "Bash(git commit -m ':*)",
+      "Bash(git push:*)"
     ]
   }
 }
