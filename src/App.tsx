@@ -8,7 +8,7 @@ const VISUALIZER_URL = 'https://renoviz-world-visualizer.vercel.app/t/vm3c69ml';
 const MATERIAL_IMAGES = [
   'https://images.unsplash.com/photo-1583847268964-b28dc8f51f92?w=600&q=80', // white marble kitchen countertop
   'https://images.unsplash.com/photo-1600566752355-35792bedcfea?w=600&q=80', // dark granite countertop
-  'https://images.unsplash.com/photo-1556909219-fd55dbe96a08?w=600&q=80',   // white quartz kitchen
+  'https://images.unsplash.com/photo-1600585152220-90363fe7e115?w=600&q=80', // white quartz kitchen
   'https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80', // dark stone countertop
 ];
 
